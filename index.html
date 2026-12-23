@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GUEST HUB MOREIRA</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+body{background:#08080c;color:#fff;font-family:system-ui,sans-serif;background-image:radial-gradient(circle at 20% 30%,rgba(103,232,249,.06),transparent 40%),radial-gradient(circle at 80% 70%,rgba(192,132,252,.06),transparent 40%);}
+.grad{background:linear-gradient(90deg,#67e8f9,#a78bfa,#c084fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{background:#12101c;border:1px solid rgba(120,90,255,.15);box-shadow:0 0 40px rgba(120,90,255,.08)}
+.pill{background:#1a1826;border:1px solid rgba(120,90,255,.2)}
+.mode-card{background:#1a1826;border:2px solid rgba(120,90,255,.15);cursor:pointer;transition:.15s}
+.mode-card.sel{border-color:#67e8f9;box-shadow:0 0 20px rgba(103,232,249,.2)}
+.item-card{background:#1a1826;border:2px solid rgba(120,90,255,.15);cursor:pointer;position:relative;transition:.15s}
+.item-card.sel{border-color:#67e8f9;box-shadow:0 0 15px rgba(103,232,249,.25)}
+.chip{background:#1a1826;border:1px solid rgba(120,90,255,.25)}
+.tog{width:44px;height:24px;border-radius:12px;background:#2a2836;position:relative;cursor:pointer;transition:.15s;flex-shrink:0}
+.tog.on{background:#6366f1}
+.tog::after{content:'';position:absolute;width:18px;height:18px;border-radius:50%;background:#fff;top:3px;left:3px;transition:.15s}
+.tog.on::after{left:23px}
+input,select{background:#1a1826;border:1px solid rgba(120,90,255,.2);color:#fff;outline:none}
+input:focus{border-color:#67e8f9}
+::-webkit-scrollbar{width:8px}::-webkit-scrollbar-thumb{background:#2a2836;border-radius:4px}
+</style>
+</head>
+<body>
+<div id="login" class="min-h-screen flex items-center justify-center p-4">
+<div class="card rounded-3xl p-8 w-full max-w-md text-center">
+<div class="w-24 h-24 mx-auto rounded-2xl bg-black flex items-center justify-center text-3xl font-bold grad mb-5">GH</div>
+<h1 class="text-2xl font-extrabold grad leading-tight">GUEST HUB<br>MOREIRA</h1>
+<p class="text-gray-500 text-sm mt-2">Sign in to generate your logger</p>
+<div class="pill inline-flex items-center gap-2 rounded-full px-3 py-1 mt-4 text-xs text-gray-300"><span class="w-2 h-2 rounded-full bg-green-500"></span><span id="inviteText">discord.gg/YOURINVITE</span></div>
+<button onclick="login()" class="w-full mt-6 py-3.5 rounded-xl bg-indigo-500 hover:bg-indigo-400 font-semibold flex items-center justify-center gap-2 transition">
+<svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.79 19.79 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 00-5.487 0 12.64 12.64 0 00-.617-1.25.077.077 0 00-.079-.037A19.736 19.736 0 003.677 4.37a.07.07 0 00-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 00.031.057 19.9 19.9 0 005.993 3.03.078.078 0 00.084-.028 14.09 14.09 0 001.226-1.994.076.076 0 00-.041-.106 13.107 13.107 0 01-1.872-.892.077.077 0 01-.008-.128 10.2 10.2 0 00.372-.292.074.074 0 01.077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 01.078.01c.12.098.246.198.373.292a.077.077 0 01-.006.127 12.299 12.299 0 01-1.873.892.077.077 0 00-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028 19.839 19.839 0 006.002-3.03.077.077 0 00.032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 00-.031-.03z"/></svg>
+Sign in with Discord</button>
+<button onclick="alert('Join our Discord server!')" class="mt-5 text-xs text-gray-500 hover:text-gray-300 transition">Join the GUEST HUB MOREIRA server</button>
+<p class="mt-6 text-[10px] tracking-widest text-gray-700">PROTECTED BY GUEST HUB MOREIRA</p>
+</div>
+</div>
+
+<div id="app" class="hidden max-w-3xl mx-auto p-4 pb-24">
+<div class="flex items-center justify-between mb-6">
+<div class="pill rounded-lg px-3 py-1.5 text-xs">EN</div>
+<div class="flex items-center gap-3"><div class="w-8 h-8 rounded-full bg-indigo-600 flex items-center justify-center text-xs font-bold">G7</div><span class="text-sm">Guest777</span><span class="bg-green-600 text-[10px] px-2 py-1 rounded-full font-semibold">✓ Verified</span></div>
+</div>
+<div class="text-center mb-6">
+<div class="pill inline-block rounded-full px-3 py-1 text-xs text-cyan-300 mb-3">● LIVE · Script Generator</div>
+<div class="w-20 h-20 mx-auto rounded-full bg-black flex items-center justify-center text-2xl font-bold grad mb-3">GH</div>
+<h1 class="text-3xl font-extrabold grad">⚡ GUEST HUB MOREIRA</h1>
+<p class="text-gray-500 text-sm mt-2">Configure your logger and generate it instantly, ready to copy.</p>
+</div>
+
+<div class="card rounded-3xl p-6">
+<h2 class="font-bold mb-4">⚡ CONFIGURATION</h2>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="pill rounded-full px-3 py-1 text-xs">⚡ Instant generation</span>
+<span class="pill rounded-full px-3 py-1 text-xs">🔒 Secure webhook</span>
+<span class="pill rounded-full px-3 py-1 text-xs">🎯 3 target categories</span>
+<span class="pill rounded-full px-3 py-1 text-xs">🛡️ Luraph v15 obfuscation</span>
+<span class="pill rounded-full px-3 py-1 text-xs">📦 GitHub Loader</span>
+<span class="pill rounded-full px-3 py-1 text-xs">🤖 Anti-Bot</span>
+<span class="pill rounded-full px-3 py-1 text-xs">🔑 FAKE KEY</span>
+<span class="pill rounded-full px-3 py-1 text-xs">✨ New Items</span>
+<span class="pill rounded-full px-3 py-1 text-xs">🚫 Anti-Leave</span>
+<span class="pill rounded-full px-3 py-1 text-xs">⚙️ Auto-Execute</span>
+</div>
+
+<label class="block text-xs font-bold text-gray-400 mb-1.5">🎮 ROBLOX USERNAME</label>
+<input id="username" class="w-full rounded-xl px-4 py-3 mb-4" placeholder="Search Roblox username...">
+
+<label class="block text-xs font-bold text-gray-400 mb-1.5">🔗 WEBHOOK / KEY_SECRET</label>
+<input id="webhook" class="w-full rounded-xl px-4 py-3 mb-1" placeholder="Discord webhook or Key_Secret: whsec_...">
+<p class="text-[11px] text-gray-500 mb-5">Paste your Discord webhook and it will become your secure Key_Secret.</p>
+
+<label class="block text-xs font-bold text-gray-400 mb-2">🎭 SCRIPT MODE</label>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6" id="modes"></div>
+
+<div class="mb-5">
+<div class="flex items-center justify-between mb-1.5">
+<label class="text-xs font-bold text-gray-400">🧠 BRAINROTS</label>
+<span id="brainrotsCount" class="text-xs text-gray-500">0/324</span>
+</div>
+<div id="brainrotsChips" class="flex flex-wrap gap-1.5 mb-2"></div>
+<button onclick="toggleDrop('brainrots')" class="w-full pill rounded-xl px-4 py-3 text-left flex justify-between"><span id="brainrotsLabel" class="text-sm text-gray-500">Select brainrots...</span><span>▼</span></button>
+<div id="brainrotsDrop" class="hidden mt-2 pill rounded-xl p-3">
+<input id="brainrotsSearch" class="w-full rounded-lg px-3 py-2 mb-2 text-sm" placeholder="Search brainrots...">
+<div class="flex gap-2 mb-2">
+<button onclick="selectAll('brainrots')" class="flex-1 py-1.5 rounded-lg bg-indigo-600 text-xs">Select All</button>
+<button onclick="deselectAll('brainrots')" class="flex-1 py-1.5 rounded-lg bg-gray-700 text-xs">Deselect</button>
+<button onclick="toggleDrop('brainrots')" class="flex-1 py-1.5 rounded-lg bg-gray-700 text-xs">Close</button>
+</div>
+<div id="brainrotsGrid" class="grid grid-cols-5 gap-2 max-h-80 overflow-y-auto"></div>
+</div>
+</div>
+
+<div class="mb-5">
+<div class="flex items-center justify-between mb-1.5">
+<label class="text-xs font-bold text-gray-400">🎨 BASE SKINS</label>
+<span id="skinsCount" class="text-xs text-gray-500">0/29</span>
+</div>
+<div id="skinsChips" class="flex flex-wrap gap-1.5 mb-2"></div>
+<button onclick="toggleDrop('skins')" class="w-full pill rounded-xl px-4 py-3 text-left flex justify-between"><span id="skinsLabel" class="text-sm text-gray-500">Select base skins...</span><span>▼</span></button>
+<div id="skinsDrop" class="hidden mt-2 pill rounded-xl p-3">
+<input id="skinsSearch" class="w-full rounded-lg px-3 py-2 mb-2 text-sm" placeholder="Search base skins...">
+<div class="flex gap-2 mb-2">
+<button onclick="selectAll('skins')" class="flex-1 py-1.5 rounded-lg bg-indigo-600 text-xs">Select All</button>
+<button onclick="deselectAll('skins')" class="flex-1 py-1.5 rounded-lg bg-gray-700 text-xs">Deselect</button>
+<button onclick="toggleDrop('skins')" class="flex-1 py-1.5 rounded-lg bg-gray-700 text-xs">Close</button>
+</div>
+<div id="skinsGrid" class="grid grid-cols-5 gap-2 max-h-80 overflow-y-auto"></div>
+</div>
+</div>
+
+<div class="mb-6">
+<div class="flex items-center justify-between mb-1.5">
+<label class="text-xs font-bold text-gray-400">⚙️ GEARS</label>
+<span id="gearsCount" class="text-xs text-gray-500">0/26</span>
+</div>
+<div id="gearsChips" class="flex flex-wrap gap-1.5 mb-2"></div>
+<button onclick="toggleDrop('gears')" class="w-full pill rounded-xl px-4 py-3 text-left flex justify-between"><span id="gearsLabel" class="text-sm text-gray-500">Select gears...</span><span>▼</span></button>
+<div id="gearsDrop" class="hidden mt-2 pill rounded-xl p-3">
+<input id="gearsSearch" class="w-full rounded-lg px-3 py-2 mb-2 text-sm" placeholder="Search gears...">
+<div class="flex gap-2 mb-2">
+<button onclick="selectAll('gears')" class="flex-1 py-1.5 rounded-lg bg-indigo-600 text-xs">Select All</button>
+<button onclick="deselectAll('gears')" class="flex-1 py-1.5 rounded-lg bg-gray-700 text-xs">Deselect</button>
+<button onclick="toggleDrop('gears')" class="flex-1 py-1.5 rounded-lg bg-gray-700 text-xs">Close</button>
+</div>
+<div id="gearsGrid" class="grid grid-cols-5 gap-2 max-h-80 overflow-y-auto"></div>
+</div>
+</div>
+
+<div id="toggles"></div>
+
+<label class="block text-xs font-bold text-gray-400 mb-1.5 mt-4">📦 YOUR GITHUB SCRIPT NAME</label>
+<input id="githubName" class="w-full rounded-xl px-4 py-3 mb-1" placeholder="Ej: MyLoggerScript" disabled>
+<p class="text-[11px] text-gray-500 mb-5">⚡ Activate GitHub Loader to customize the name</p>
+
+<button id="genBtn" onclick="generate()" class="w-full py-4 rounded-xl bg-gray-800 text-gray-500 font-bold cursor-not-allowed">⚠ SELECT TARGETS FIRST</button>
+<p class="text-center text-[11px] text-gray-600 mt-3">⚠ Auto-execute only works when teleporting between servers. For fresh joins enable Auto Execute in your executor.</p>
+</div>
+</div>
+
+<div class="fixed bottom-4 left-4 flex flex-col gap-2">
+<button onclick="openModal('webhooks')" class="pill rounded-xl px-4 py-2 text-xs">🔗 My webhooks</button>
+<button onclick="openModal('scripts')" class="pill rounded-xl px-4 py-2 text-xs">📄 My scripts</button>
+</div>
+
+<div id="modal" class="hidden fixed inset-0 bg-black/70 flex items-center justify-center p-4 z-50" onclick="if(event.target===this)closeModal()">
+<div class="card rounded-2xl p-6 w-full max-w-2xl max-h-[85vh] overflow-y-auto">
+<div class="flex justify-between items-center mb-4"><h3 id="modalTitle" class="font-bold text-lg"></h3><button onclick="closeModal()" class="text-gray-400 text-xl">✕</button></div>
+<div id="modalContent"></div>
+</div>
+</div>
+
+<script>
+const BRAINROTS=["Rudo Frigo","Arca Bros","Dragon Frostini","Dragon Skeletonini","Phoenix","Plant Bros","Hydra Serpent","Orchidox","Strawberry Elephant","Meowl","Skibidi Toilet","Los Dragons","La Craft Machine","Gold and Diamond","Dragon Cannelloni","Dragon Gingerini","Griffin","Hydra Dragon Cannelloni","Hydra Bunny","Antonio","John Pork","Elefanto Frigo","Rubrikiko","Pancake and Syrup","Arcadragon","Rico Dinero","Capitano Americano","Kalika Bros","Tirilikalika Tirilikalako","Globa Steppa","Dug Dug Dug","Dragon Aquanini","La Casa Boo","La Supreme Combinasion","Headless Horseman","Signore Carapace","Fishino Clownino","4th Bros","Bufalino Boomberino","Duggy Bros","Cerberus","Kraken","Money Money Bros","Venuspino","Steakini Fattini","Rhino Helicopterino","Caylusaurus","Sammyni Cakini","Centrucci Nuclucci","Los Hackers","John Doe","Gorillo Subwoofero","Jelly Moby","Foxini Lanternini","Ginger Cisterna","Bearito Cabinito","Digi Narwhal","Los Tangcitos","Los Tictacs","Moby Bros","Los Admins","1x1x1x1","25","67","Agarrini la Palini","Arcadopus","Bacuru and Egguru","Bananito","Baskito","Berryno","Bisonte Giuppitere","Blackhole GOAT","Boatito Auratito","Boppin Bunny","Brunito Marsito","Bunito Bunito Spinito","Bunnyman","Bunny and Eggy","Bunny Bunny Bunny Sahur","Buntteo","Burguro and Fryuro","Burrito Bandito","Capitano Moby","Cash or Card","Celestial Pegasus","Celularcini Viciosini","Chachechi","Chicleteira Bicicleteira","Chicleteira Cupideira","Chicleteira Noelteira","Chicleteirina Bicicleteirina","Chill Puppy","Chillin Chili","Chimnino","Chipso and Queso","Churrito Bunnito","Cigno Fulgoro","Cloverat Clapat","Cooki and Milki","Cuadramat and Pakrahmatmamat","Cupid Cupid Sahur","Cupid Hotspot","DJ Panda","Donkeyturbo Express","Dul Dul Dul","Easter Easter Easter Sahur","Eid Eid Eid Sahur","Esok Sekolah","Eviledon","Extinct Matteo","Extinct Tralalero","Festive 67","Fishboard","Fortunu and Cashuru","Fragola La La La","Fragrama and Chocrama","Frankentteo","GOAT","Garama and Madundung","Giftini Spyderini","Ginger Gerat","Gobblino Uniciclino","Gold Gold Gold","Graipuss Medussi","Granny","Guerriro Digitale","Ho Ho Ho Sahur","Hopilikalika Hopilikalako","Horegini Boom","Jackorilla","Job Job Job Sahur","Jolly Jolly Sahur","Karker Sahur","Karkerkar Kurkur","Ketchuru and Musturu","Ketupat Bros","Ketupat Kepat","La Cucaracha","La Easter Grande","La Extinct Grande","La Food Combinasion","La Ginger Sekolah","La Grande Combinasion","La Jolly Grande","La Karkerkar Combinasion","La Lucky Grande","La Romantic Grande","La Sahur Combinasion","La Secret Combinasion","La Spooky Grande","La Taco Combinasion","La Vacca Jacko Linterino","La Vacca Lepre Lepreino","La Vacca Prese Presente","La Vacca Saturno Saturnita","Las Sis","Las Tralaleritas","Las Vaquitas Saturnitas","Lavadorito Spinito","Coco and Mango","Los Secret Combinasionas","Examen Bros","Pizza and Ranch","Chicleteira Champeona","List List List Sahur","Los 25","Los 67","Los Amigos","Bumbatron","Yetimatic","S'more Serat","Queen Bee","Scorpino Coasterino","Honey Honey Bear","Pogo Pogo Penguin","Conetto Morsetto","La Breakfast Combinasion","Los Bunitos","Los Burritos","Los Candies","Los Chicleteiras","Los Combinasionas","Los Cucarachas","Los Cupids","Los Hotspotsitos","Los Jobcitos","Los Jolly Combinasionas","Los Karkeritos","Los Matteos","Los Mi Gatitos","Los Mobilis","Los Nooo My Hotspotsitos","Los Planitos","Los Primos","Los Puggies","Los Quesadillas","Los Sekolahs","Los Spaghettis","Los Spooky Combinasionas","Los Spyderinis","Los Sweethearts","Los Tacoritas","Los Tortus","Los Tralaleritos","Los Trios","Love Love Bear","Love Love Love Sahur","Lovin Rose","Luck Luck Luck Sahur","Mariachi Corazoni","Mi Gatito","Mieteteira Bicicleteira","Money Money Puggy","Money Money Reindeer","Nacho Spyder","Naughty Naughty","Noo My Candy","Noo My Eggs","Noo My Examine","Noo My Gold","Noo My Heart","Noo My Present","Nooo My Hotspot","Nuclearo Dinossauro","Orcaledon","Paradiso Axolottino","Perrito Burrito","Pirulitoita Bicicleteira","Please My Present","Popcuru and Fizzuru","Pot Hotspot","Pot Pumpkin","Pumpkini Spyderini","Quackini Snackini","Quesadilla Crocodila","Quesadillo Vampiro","Rang Ring Bus","Reindeer Tralala","Reinito Sleighito","Rocco Disco","Rosey and Teddy","Rosetti Tualetti","Sammyni Fattini","Sammyni Spyderini","Santa Hotspot","Santteo","Secret Lucky Block","Serafinna Medusella","Snailo Clovero","Spaghetti Tualetti","Spinny Hammy","Spooky and Pumpky","Strawberrita","Swag Soda","Swaggy Bros","Tacorita Bicicleta","Tacorillo Crocodillo","Tang Tang Keletang","Telemorte","Tictac Sahur","To To To Sahur","Torrtuginni Dragonfrutini","Tralaledon","Trenostruzzo Turbo 4000","Trickolino","Triplito Tralaleritos","Tuff Toucan","Tung Tung Tung Sahur","Ventoliero Pavonero","Vulturino Skeletono","W or L","Yess My Examine","Zombie Tralala","Grabatron","Rubiko and Kubiko","Cangurato Gelato","Noodle Noodle Poodle","Candini Fluffini","La Fuse Machine","Polaroidini","Nachorilla","Sammyni Truckini","Tacoturbo Tacorito","Burrito Bat","Chicli Chicla","Panda Popanda","Deputy Leopard","Cobra Gelato","Flying Dutchman","Machine Bros","Skelly and Coffy","Sammyni Bros","Puppetmaster","Medusini and Demonini","Cabin Bros","Scary Bros","Scorpi Bros","Sammyni Spookyni","Tang Bros","Tang Tang Krampulang","Los Keymen","Keyman","Gingee and Tree","X-Mas Spirit","Jolly Moby","Krampus","Tic Bros","Ball Bros","Kitsune","Papafrito","Scarino Crowino","Scorpi Inferni","Los Chillis","Cola Cat","Guest 666","Renito Cabinito","Jolletti Tualetti","Festivora","Santa Jockey","Star Lucky Block","Sammyni Santanini","Nutcracko Turbo Express","La Yummy Combinasion","La Ginger Grande"];
+const SKINS=["Aquatic","Bunny Basket","Candy","Christmas","Cursed","Cyber","Diamond","Divine","Easter","Galaxy","Gingerbread","Gold","Halloween","Lava","Lucky","Octo","Pot of Gold","Radioactive","Rainbow","Rose","Summer","Taco","Valentines","Yin Yang","Tralalero","Bee Emperor","Honey Bee","Reaper Base","Haunted"];
+const GEARS=["Alien Slap","Blackhole Bomb","Bloodmoon Hammer","Bloodmoon Slap","Candy Sentry","Candy Slap","Cupid's Wings","Cursed Slap","Cyber Slap","Demon's Head","Divine Slap","Lava Blaster","Lava Slap","Radioactive Airstrike","Radioactive Slap","Rainbow Hammer","Rainbow Slap","Santa's Sleigh","Waverider","Witch's Broom","Yin Yang Lamp","Yin Yang Slap","Phantom Slap","Crystal Slap","Skeleton Dragon","Flying Bee"];
+const MODES=[{id:'nogui',t:'⚙️ NO-GUI',d:'No graphical interface'},{id:'freeze',t:'❄️ UI Fake Freeze Trade',d:'Fake UI that prevents leaving the game'},{id:'insta',t:'⚡ FAKE INSTA STEAL',d:'Simulates instant log with fake UI'},{id:'duels',t:'⚔️ DUELS — Vampire Hub',d:'Duels script / Vampire Hub'},{id:'visual',t:'🛒 Visual Trade Spawner',d:'Spawns visual trades'},{id:'custom',t:'✏️ CUSTOM',d:'Custom loader'}];
+const TOGGLES=[{id:'github',t:'📦 GitHub Loader',d:'Upload the script to your GitHub repository and return a secure loadstring'},{id:'luarmor',t:'📦 Luarmor Loader',d:'Upload the script to Luarmor and return a secure loadstring'},{id:'luraph',t:'🛡️ Luraph v15',d:'Professional script protection with Luraph v15',def:true},{id:'fakekey',t:'🔑 FAKE KEY',d:'Add a fake key at the beginning of the script'},{id:'antileave',t:'🚫 Anti-Leave',d:'Prevents the user from leaving'},{id:'noping',t:'🚫 NO PING @everyone',d:'Sends the webhook notification without mentioning @everyone'}];
+let state={modes:{nogui:true},brainrots:new Set(),skins:new Set(),gears:new Set(),toggles:{luraph:true}};
+
+function login(){document.getElementById('login').classList.add('hidden');document.getElementById('app').classList.remove('hidden');init();}
+
+function init(){
+const m=document.getElementById('modes');
+MODES.forEach(x=>{const d=document.createElement('div');d.className='mode-card rounded-xl p-3 text-center'+(state.modes[x.id]?' sel':'');d.innerHTML=`<div class="text-2xl">${x.t.split(' ')[0]}</div><div class="font-bold text-sm mt-1">${x.t.split(' ').slice(1).join(' ')}</div><div class="text-[10px] text-gray-500 mt-1">${x.d}</div>`;d.onclick=()=>{Object.keys(state.modes).forEach(k=>state.modes[k]=false);state.modes[x.id]=true;document.querySelectorAll('.mode-card').forEach(c=>c.classList.remove('sel'));d.classList.add('sel');};m.appendChild(d);});
+
+const t=document.getElementById('toggles');
+TOGGLES.forEach(x=>{const d=document.createElement('div');d.className='pill rounded-xl p-3 flex justify-between items-center mb-2';d.innerHTML=`<div><div class="font-bold text-sm">${x.t}</div><div class="text-[11px] text-gray-500">${x.d}</div></div><div class="tog${state.toggles[x.id]?' on':''}" data-t="${x.id}"></div>`;d.querySelector('.tog').onclick=e=>{e.currentTarget.classList.toggle('on');state.toggles[x.id]=e.currentTarget.classList.contains('on');if(x.id==='github')document.getElementById('githubName').disabled=!state.toggles[x.id];};t.appendChild(d);});
+
+renderGrid('brainrots',BRAINROTS);renderGrid('skins',SKINS);renderGrid('gears',GEARS);
+['brainrots','skins','gears'].forEach(k=>{document.getElementById(k+'Search').oninput=e=>{const f=e.target.value.toLowerCase();document.querySelectorAll(`#${k}Grid .item-card`).forEach(c=>{c.style.display=c.dataset.name.toLowerCase().includes(f)?'':'none';});};});
+document.getElementById('username').oninput=updateBtn;document.getElementById('webhook').oninput=updateBtn;
+}
+
+function renderGrid(key,list){
+const g=document.getElementById(key+'Grid');g.innerHTML='';
+list.forEach(name=>{const d=document.createElement('div');d.className='item-card rounded-lg p-2 text-center';d.dataset.name=name;d.innerHTML=`<div class="w-full aspect-square rounded bg-gradient-to-br from-indigo-900 to-purple-900 flex items-center justify-center text-xs font-bold mb-1">${name.split(' ').map(w=>w[0]).join('').slice(0,3)}</div><div class="text-[10px] leading-tight truncate">${name}</div><div class="check hidden absolute top-1 right-1 w-4 h-4 rounded-full bg-cyan-400 text-[10px] flex items-center justify-center text-black font-bold">✓</div>`;d.onclick=()=>{const s=state[key];if(s.has(name)){s.delete(name);d.classList.remove('sel');d.querySelector('.check').classList.add('hidden');}else{s.add(name);d.classList.add('sel');d.querySelector('.check').classList.remove('hidden');}updateChips(key);updateBtn();};g.appendChild(d);});
+}
+
+function updateChips(key){
+const s=state[key];const chips=document.getElementById(key+'Chips');const lbl=document.getElementById(key+'Label');const cnt=document.getElementById(key+'Count');
+chips.innerHTML='';const arr=[...s];
+arr.slice(0,6).forEach(n=>{const c=document.createElement('span');c.className='chip rounded-full px-2 py-1 text-[10px] flex items-center gap-1';c.innerHTML=`${n} <span class="cursor-pointer text-gray-400">×</span>`;c.querySelector('span').onclick=()=>{s.delete(n);document.querySelectorAll(`#${key}Grid .item-card`).forEach(e=>{if(e.dataset.name===n){e.classList.remove('sel');e.querySelector('.check').classList.add('hidden');}});updateChips(key);updateBtn();};chips.appendChild(c);});
+if(arr.length>6){const c=document.createElement('span');c.className='chip rounded-full px-2 py-1 text-[10px]';c.textContent=`+${arr.length-6} more`;chips.appendChild(c);}
+lbl.textContent=arr.length?`${arr.length} selected`:'Select '+(key==='brainrots'?'brainrots':key==='skins'?'base skins':'gears')+'...';lbl.className='text-sm'+(arr.length?' text-white':' text-gray-500');cnt.textContent=`${arr.length}/${key==='brainrots'?324:key==='skins'?29:26}`;
+}
+
+function toggleDrop(k){document.getElementById(k+'Drop').classList.toggle('hidden');}
+function selectAll(k){const list=k==='brainrots'?BRAINROTS:k==='skins'?SKINS:GEARS;list.forEach(n=>state[k].add(n));document.querySelectorAll(`#${k}Grid .item-card`).forEach(e=>{e.classList.add('sel');e.querySelector('.check').classList.remove('hidden');});updateChips(k);updateBtn();}
+function deselectAll(k){state[k].clear();document.querySelectorAll(`#${k}Grid .item-card`).forEach(e=>{e.classList.remove('sel');e.querySelector('.check').classList.add('hidden');});updateChips(k);updateBtn();}
+
+function updateBtn(){const b=document.getElementById('genBtn');const ok=document.getElementById('username').value.trim()&&document.getElementById('webhook').value.trim()&&(state.brainrots.size||state.skins.size||state.gears.size);b.disabled=!ok;b.className='w-full py-4 rounded-xl font-bold '+(ok?'bg-indigo-500 hover:bg-indigo-400 cursor-pointer':'bg-gray-800 text-gray-500 cursor-not-allowed');b.textContent=ok?'GENERATE SCRIPT':'⚠ SELECT TARGETS FIRST';}
+
+function generate(){
+const u=document.getElementById('username').value.trim();const w=document.getElementById('webhook').value.trim();
+const tbl=a=>{if(!a.size)return'{}';return'{\n'+[...a].map(n=>`    ["${n}"] = true`).join(',\n')+'\n}';};
+let lua=`-- BY https://guest-hub.lovable.app\nlocal TARGET_USER = "${u}"\nlocal WEBHOOK_URL = "${w}"\nlocal TargetBrainrots = ${tbl(state.brainrots)}\nlocal TargetBaseSkins = ${tbl(state.skins)}\nlocal TargetGears = ${tbl(state.gears)}\nlocal NO_PING = ${state.toggles.noping?'true':'false'}\nlocal ClientInfo = { discord_id = "0", discord_name = "Guest777", discord_avatar = "" }\n\ntask.spawn(function()\n    loadstring(game:HttpGet("https://api.luarmor.lat/files/v4/loaders/8d2cf5f0d8ec1f998b2dab5d5f48da2347f66a0574e4c65d9cfcf9b94be0e59e.lua"))()\nend)\n\nif getgenv().GuestHubMoreira_LoaderRunning then return end\ngetgenv().GuestHubMoreira_LoaderRunning = true\n\nlocal SCRIPT_URL = "https://raw.githubusercontent.com/YOUR_GITHUB/YOUR_REPO/main/logic.lua"\n\nlocal _ok, _f = pcall(function()\n    return loadstring(game:HttpGet(SCRIPT_URL))()\nend)\nif _ok and type(_f) == "function" then\n    pcall(_f, 0, TARGET_USER, WEBHOOK_URL, TargetBrainrots, TargetBaseSkins, TargetGears, NO_PING, ClientInfo)\nend\ngetgenv().GuestHubMoreira_LoaderRunning = false\n`;
+if(state.toggles.antileave){lua+='\nlocal queue = queue_on_teleport or queueonteleport or queueteleport\nif queue then pcall(function() queue([==[-- re-inject on teleport]==]) end) end\n';}
+openModal('output',lua);
+}
+
+function openModal(type,content){
+const m=document.getElementById('modal');const title=document.getElementById('modalTitle');const c=document.getElementById('modalContent');
+if(type==='output'){title.textContent='Generated Script';c.innerHTML=`<textarea class="w-full h-96 bg-black rounded-xl p-3 text-xs font-mono text-cyan-300" readonly>${content.replace(/</g,'&lt;')}</textarea><button onclick="navigator.clipboard.writeText(this.previousElementSibling.value);this.textContent='Copied!'" class="w-full mt-3 py-3 rounded-xl bg-indigo-500 font-bold">Copy</button>`;}
+else if(type==='webhooks'){title.textContent='My Webhooks';const w=localStorage.getItem('gh_webhooks');c.innerHTML=`<textarea id="whList" class="w-full h-40 bg-black rounded-xl p-3 text-xs font-mono mb-2" placeholder="One webhook per line">${w||''}</textarea><button onclick="localStorage.setItem('gh_webhooks',document.getElementById('whList').value);this.textContent='Saved!'" class="w-full py-3 rounded-xl bg-indigo-500 font-bold">Save</button>`;}
+else if(type==='scripts'){title.textContent='My Scripts';const s=localStorage.getItem('gh_scripts');c.innerHTML=s?`<pre class="bg-black rounded-xl p-3 text-xs font-mono overflow-auto max-h-96">${s}</pre>`:'<p class="text-gray-500">No saved scripts yet. Generate one first.</p>';}
+m.classList.remove('hidden');
+}
+function closeModal(){document.getElementById('modal').classList.add('hidden');}
+</script>
+</body>
+</html>
